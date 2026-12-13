@@ -1,4 +1,4 @@
-# Kuis Kemerdekaan NuGraH Python PictoBlox FIX #
+# Kuis Kemerdekaan NuGraH Python PictoBlox #
 
 ## INFORMASI PROJECT
 
